@@ -1,4 +1,6 @@
-class Solution {
+package Arrays.Easy;
+
+class ConcatenationofArray {
     public int[] getConcatenation(int[] nums) {
         int[] arr=new int[nums.length*2];
 

@@ -1,2 +1,11 @@
 We can use indexOf() to check existence of letter in string 
 contains() only works with string that's why use indexOf()
+
+Longest Increasing Subsequence - Variants 
+Longest Common substring
+Longest Common Subsequence
+Longest Common Prefix
+KMP Algorithm
+Shortest Palindrome 
+Longest Palindrome Substring
+Count Palindrome Subsequence in given string 

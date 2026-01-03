@@ -1,6 +1,6 @@
-14. [Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/)
+package Arrays.Easy;//14. [Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/)
 
-class Solution {
+class CellsWithOddValue {
     public int oddCells(int m, int n, int[][] indices) {
         
         int[][] mat=new int[m][n];

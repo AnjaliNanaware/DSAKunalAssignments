@@ -1,5 +1,9 @@
+package Arrays.Easy;
+
+import java.util.List;
+
 // 11. [Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/)
-class Solution {
+class CountItemsMatchingRule {
     public int countMatches(List<List<String>> items, String ruleKey, String ruleValue) {
         
         int cnt=0;

@@ -1,4 +1,6 @@
-class Solution {
+package Arrays.Easy;
+
+class MatrixRotation {
     public boolean findRotation(int[][] mat, int[][] target) {
         
         for(int i=0;i<4;i++){
