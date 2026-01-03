@@ -1,6 +1,6 @@
-// - [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/)
+package String.Easy;// - [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/)
 
-class Solution {
+class RobotReturnToOrigin {
     public boolean judgeCircle(String moves) {
 
         int x=0,y=0;
